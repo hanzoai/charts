@@ -1,5 +1,7 @@
 # Hanzo Charts
 
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/charts&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/hanzoai/charts&ref=main&action=edit)
+
 Helm charts for Hanzo services. A chart is the shape; the values that run
 production live in `hanzo/universe`. Each chart publishes to
 `oci.hanzo.ai/charts` by version, once.
